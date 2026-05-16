@@ -8,6 +8,6 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
       console.log("✅ Token saved in extension");
       sendResponse({ success: true });
     });
-    return true; // IMPORTANT
+    return true;
   }
 });

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Memory Capture",
+  "version": "1.0",
+
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://link-locker-vw7w.vercel.app/*"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://link-locker-vw7w.vercel.app/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

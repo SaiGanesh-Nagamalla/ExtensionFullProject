@@ -6,8 +6,8 @@ import MemoryGrid from "../components/MemoryGrid";
 import {
   getAllMemories,
   deleteMemory,
-  searchMemories, // ✅ MISSING IMPORT FIXED
-} from "../api/memoryapi";
+  searchMemories,
+} from "../api/memoryApi.js";
 
 export default function Dashboard({ onLogout }) {
   const [memories, setMemories] = useState([]);
@@ -19,7 +19,7 @@ export default function Dashboard({ onLogout }) {
     const fetchMemories = async () => {
       setLoading(true);
       const data = await getAllMemories();
-      setMemories(data);
+      etMemories(data);
       setLoading(false);
     };
     fetchMemories();
@@ -56,7 +56,7 @@ export default function Dashboard({ onLogout }) {
       </div>
 
       {/* Main */}
-      <div className="flex-1 flex flex-col ml-64">
+      <div classsName="flex-1 flex flex-col ml-64">
         
         {/* Header */}
         <div className="sticky top-0 z-20">
